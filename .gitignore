@@ -1,0 +1,21 @@
+# 모델 가중치 (노트북 재실행으로 재생성, GitHub 100MB 제한 초과 파일 포함)
+*.pth
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# torchvision 등이 내려받는 데이터셋
+**/data/cifar-10-batches-py/
+**/data/stl10_binary/
+**/data/FashionMNIST/
+**/data/MNIST/
+*.tar.gz
+*.zip
